@@ -1,0 +1,6 @@
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+plotly>=5.18
+dash>=2.14
+gunicorn>=23.0
